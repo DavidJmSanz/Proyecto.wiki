@@ -1,0 +1,1 @@
+las funcionalidades en una narracion
